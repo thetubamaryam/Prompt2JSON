@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+
+  "name": "Prompt2JSON",
+  "description": "✨ Capture prompts from Claude and ChatGPT, then turn them into clean, structured JSON automatically.",
+  "version": "1.0",
+
+  "action": {
+    "default_icon": {
+      "16": "logo.PNG",
+      "48": "logo.PNG",
+      "128": "logo.PNG"
+    }
+  },
+
+  "icons": {
+    "16": "logo.PNG",
+    "48": "logo.PNG",
+    "128": "logo.PNG"
+  },
+
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "scripting"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "content_scripts": [
+    {
+      "matches": [
+        "*://claude.ai/*",
+        "*://chat.openai.com/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}

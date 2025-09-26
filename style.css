@@ -1,0 +1,93 @@
+/* Body */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("images/bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+/* Header */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* Push everything to the right */
+  padding: 10px 20px;
+  background: transparent; /* Remove white background */
+}
+
+.logo {
+  height: 80px; /* bigger than before */
+  width: auto;
+  margin-right: 8px;
+}
+
+
+.app-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff; /* white for better contrast */
+  margin: 0;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  /* Purple → Blue gradient */
+  color: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+h2, h3 {
+  color: #fff;
+}
+
+textarea {
+  width: 95%;
+  height: 100px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 8px;
+  resize: none;
+  background: rgba(255, 255, 255, 0.1); /* semi-transparent white */
+  color: white;
+}
+
+textarea::placeholder {
+  color: #ddd;
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #ff6ec4; /* pink */
+  background: linear-gradient(45deg, #ff6ec4, #7873f5);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+pre {
+  background: linear-gradient(135deg, #b388eb, #f8ceec); /* purple-pink gradient */
+  padding: 15px;
+  border-radius: 8px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  color: #2e004f; /* darker purple text */
+  font-weight: 500;
+}
